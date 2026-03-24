@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+</head>
+
+<body>
+<div id="intro">
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+
+  <h1 class="cinematic-text">A Special Message...</h1>
+</div>
+<!-- Start -->
+ 
+<div id="start">
+  <div class="heart" onclick="askName()">❤️</div>
+  <p>Tap the heart</p>
+</div>
+
+<!-- Slides -->
+<div id="slider">
+  <div class="slide active">Hey <span id="name"></span> 🫣</div>
+  <div class="slide">I have something special...</div>
+  <div class="slide">Just for you 💌</div>
+  <div class="slide">Click anywhere 👉</div>
+</div>
+
+<!-- Final -->
+<div id="final">
+  <h2 id="typing"></h2>
+
+  <!-- Slideshow -->
+  <div class="slideshow">
+    <img id="slideImg" src="images/1.jpg">
+  </div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button id="yesBtn">Yes 💖</button>
+    <button id="noBtn">No 🙈</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

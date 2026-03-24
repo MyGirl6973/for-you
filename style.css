@@ -1,0 +1,218 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Heart */
+.heart {
+  font-size: 70px;
+  cursor: pointer;
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+/* Sections */
+#slider, #final {
+  display: none;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  font-size: 22px;
+}
+
+.active {
+  display: block;
+}
+
+/* Typing */
+#typing {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Slideshow */
+.slideshow img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 10px 0;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #444;
+  color: white;
+  position: relative;
+}
+
+/* Falling hearts */
+.falling {
+  position: fixed;
+  top: -20px;
+  font-size: 20px;
+  animation: fall 5s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+/* Cinematic Text */
+.cinematic-text {
+  color: white;
+  font-size: 40px;
+  letter-spacing: 3px;
+  opacity: 0;
+  transform: scale(0.8);
+  animation: cinematicFade 3s ease forwards;
+}
+
+/* Animation */
+@keyframes cinematicFade {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+    filter: blur(10px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+/* STAR LAYERS */
+.stars, .stars2, .stars3 {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background-repeat: repeat;
+  animation: moveStars linear infinite;
+}
+
+/* Small stars */
+.stars {
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 3px 3px;
+  animation-duration: 50s;
+  opacity: 0.6;
+}
+
+/* Medium stars */
+.stars2 {
+  background-image: radial-gradient(white 2px, transparent 2px);
+  background-size: 6px 6px;
+  animation-duration: 100s;
+  opacity: 0.4;
+}
+
+/* Big stars */
+.stars3 {
+  background-image: radial-gradient(white 3px, transparent 3px);
+  background-size: 10px 10px;
+  animation-duration: 150s;
+  opacity: 0.3;
+}
+
+/* Movement */
+@keyframes moveStars {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+/* Cinematic Text */
+.cinematic-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  color: white;
+  font-size: 42px;
+  letter-spacing: 3px;
+  opacity: 0;
+  animation: cinematicFade 3s ease forwards;
+}
+
+@keyframes cinematicFade {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.6);
+    filter: blur(10px);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
